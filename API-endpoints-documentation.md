@@ -1,3 +1,13 @@
+# Infected Survivor
+
+* If you attempt to do any of the requests below and the survivor is infected, the request will fail and return
+
+```
+{
+    "data": "This survivor is flagged as infected"
+}
+```
+
 # Survivors
 
 ## Create a new survivor [POST /v1/survivors]
