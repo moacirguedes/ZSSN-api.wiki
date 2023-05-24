@@ -74,5 +74,3 @@ In order to accomplish this, the API must fulfill the following use cases:
 4. Don't forget to make at least a minimal documentation of the API endpoints and how to use them;
 5. You must write at least some automated tests;
 6. From the problem description above you can either do a very bare bones solution or add optional features that are not described. Use your time wisely; the absolute optimal solution might take too long to be effective in the apocalypse, so you must come up with the best possible solution that will hold up within the least ammount of time and still be able to showcase your skills in order to prove your worth.
-
-**ARE YOU [NEGAN](https://en.wikipedia.org/wiki/Negan)?**
